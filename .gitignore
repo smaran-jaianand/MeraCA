@@ -39,3 +39,19 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# planning & notes
+*.txt
+*.md
+!README.md
+
+# config files
+*.config.*
+*.config
+.env*
+*.json
+!package.json
+!package-lock.json
+*.toml
+*.yaml
+*.yml
